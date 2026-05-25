@@ -1,0 +1,14 @@
+name: sspc
+channels:
+  - pytorch
+  - nvidia
+  - pyg
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pytorch
+  - pytorch-cuda=11.8
+  - pyg
+  - numpy
+  - pandas
+  - scikit-learn

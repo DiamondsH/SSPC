@@ -1,0 +1,4 @@
+dataset,dropout,margin,llm_conf_threshold,gate_gamma,best_acc,best_precision,best_recall,best_f1,best_epoch
+pheme,0.85,0.15,0.6,0.05,0.8663,0.9149,0.8958,0.9053,5042
+twitter,0.85,0.1,0.7,0.01,0.8643,0.8353,0.9823,0.885,544.0
+weibo,0.85,0.2,0.6,1.0,0.8683,0.8932,0.9408,0.9164,3865

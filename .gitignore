@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+checkpoints/
+checkpoints_ablation/
+train_log/
+train_log_ablation/
+train_log_appendix/
+predictions_*.csv
+*.log
+*.pt.tmp
+*.ckpt
